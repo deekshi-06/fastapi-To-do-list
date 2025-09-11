@@ -1,7 +1,8 @@
 '''A simple to-do list application using FastAPI'''
 
 from fastapi import FastAPI
-from utils.util import create_todo,ToDoItem, get_todo,update_todo, delete_todo
+from utils.util import create_todo,get_todo,update_todo, delete_todo
+from schema.tables import ToDoItem
 
 app = FastAPI()
 
